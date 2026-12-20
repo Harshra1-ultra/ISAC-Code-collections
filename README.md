@@ -1,67 +1,10 @@
-# ISAC-Codes-Collection: A Collection of Codes for ISAC Research (in both MATLAB and python environments)
+# ISAC-Codes-Collection
 
-This repository is a collection of publicly available **codes, simulation packages, datasets, and reproducible implementations for Integrated Sensing and Communication (ISAC)** research.
+A curated collection of publicly available **MATLAB and Python codes, simulation packages, and datasets** for **Integrated Sensing and Communication (ISAC)** research — covering beamforming, waveform design, MIMO/RIS-assisted ISAC, near-field sensing, parameter estimation, optimization, and learning-based methods.
 
-The goal of this collection is to provide researchers with a centralized resource for studying, reproducing, and extending existing ISAC algorithms and system models, including **joint communication and sensing beamforming, waveform design, MIMO-ISAC, RIS/IRS-assisted ISAC, near-field ISAC, multi-user ISAC, sensing parameter estimation, resource allocation, optimization, and learning-based ISAC**.
+**First Update:** 5/06/2026 &nbsp;|&nbsp; **Latest Update:** 21/12/2026 &nbsp;|&nbsp; **Papers/Projects:** 67
 
----
-
-## Citation and Acknowledgement
-
-**IMPORTANT:** If you use any code, simulation framework, dataset, or implementation from this collection in research that results in a publication, please **cite the original paper associated with the corresponding code**.
-
-I also strongly recommend mentioning the existence of this **ISAC-Codes-Collection** in your manuscript when appropriate. This helps acknowledge the effort of the researchers who open-sourced their implementations and promotes reproducible research in the ISAC community.
-
-Please **do not cite this repository as a substitute for citing the original research paper**. The original paper and its authors should always receive the appropriate academic credit.
-
----
-
-## First Update: [5/06/2026]
-
-## Latest Update: [25/11/2026]
-
-**Number of Papers/Projects:** 67
-
----
-
-## What Is ISAC?
-
-**Integrated Sensing and Communication (ISAC)** is a key technology for future wireless networks in which the same wireless infrastructure, spectrum, hardware, and/or waveform are jointly utilized for both **communication and sensing**.
-
-ISAC aims to overcome the limitations of separately designed communication and sensing systems by enabling a unified architecture capable of simultaneously providing:
-
-* High-rate wireless communication
-* Target detection and localization
-* Parameter estimation
-* Radar sensing
-* Environmental perception
-* User/device tracking
-* Joint communication and sensing optimization
-* Efficient spectrum and hardware utilization
-
-ISAC is expected to play an important role in **6G wireless networks**, autonomous systems, intelligent transportation, robotics, smart factories, and integrated wireless sensing environments.
-
----
-
-## How to Use This Collection
-
-For each paper/project, the table provides the available information such as:
-
-* Paper title
-* Authors
-* Publication venue
-* Publication year
-* Research topic
-* Code language
-* Code repository
-* Dataset, if applicable
-* Simulation platform
-* DOI/paper link
-* Additional notes
-
-Researchers are encouraged to read the **original paper carefully** before using the corresponding implementation.
-
-The code should be considered a supplementary research resource rather than a replacement for understanding the mathematical formulation, assumptions, system model, and experimental methodology presented in the original publication.
+> **Citation Note:** If you use any code from this list in your work, please **cite the original paper**. Mentioning this collection is appreciated, though never as a replacement for crediting the original authors.
 
 ---
 
@@ -137,291 +80,38 @@ The code should be considered a supplementary research resource rather than a re
 | 66 | [Toward Dual-Functional Radar-Communication Systems: Optimal Waveform Design](https://doi.org/10.1109/TSP.2018.2847648) | F. Liu, L. Zhou, C. Masouros, A. Li, W. Luo, and A. Petropulu | 2018 | IEEE Transactions on Signal Processing | DFRC, waveform design, joint beamforming, radar-communication trade-offs | [Code](https://github.com/fan-liu-sustech/DFRC-Waveform-Design) |
 | 67 | [MU-MIMO Communications With MIMO Radar: From Co-Existence to Joint Transmission](https://ieeexplore.ieee.org/document/8288677) | F. Liu, C. Masouros, A. Li, H. Sun, and L. Hanzo | 2018 | IEEE Transactions on Wireless Communications | MU-MIMO, MIMO Radar, Co-existence, Joint Transmission, Waveform Design | [Code](https://github.com/yuanhao-cui/Must-Reading-on-ISAC/tree/main/Codes/Fan2018TWC%20by%20Nate%20Raymondi) |
 
-> **Note:** Please cite the original paper when using the corresponding code.
-
----
-## Related ISAC Resources
-
-This collection complements existing open-source ISAC research resources, including (Please check):
-
-- **Must-Reading-on-ISAC**, contributed by **Fan Liu (SUSTech)**, **Yuanhao Cui (BUPT)**, and **Nate Raymondi (Rice University)**:
-  [GitHub](https://github.com/yuanhao-cui/Must-Reading-on-ISAC)
-  - **Paper list with reproducible codes:**
-    1. *Toward Dual-functional Radar-Communication Systems: Optimal Waveform Design*, IEEE TSP, 2018 *(Ranked 8th most popular article in IEEE TSP)*
-    2. *MU-MIMO Communications With MIMO Radar: From Co-Existence to Joint Transmission*, IEEE TWC, 2018
-    3. *Joint Radar and Communication Design: Applications, State-of-the-Art, and the Road Ahead*, IEEE TCOM, 2020
-  - **Software platform:** MATLAB 2016/2018/2020 (To run those codes, please download and install [CVX](http://cvxr.com/cvx/) & [Manopt](https://www.manopt.org/))
-
-- **Awesome Integrated Sensing and Communications (ISAC)**, maintained by
-  **Di Zhang, Yuanhao Cui, Xiaowen Cao, Nanchi Su, Yi Gong, Fan Liu,
-  Weijie Yuan, Xiaojun Jing, J. Andrew Zhang, Jie Xu, Christos Masouros,
-  Dusit Niyato, and Marco Di Renzo**:
-  [GitHub](https://github.com/yuanhao-cui/Awesome-Integrated-Sensing-and-Communications)
----
-## Recommended Reading
-
-For researchers who are new to ISAC, it is recommended to first study foundational surveys, tutorials, and overview papers before working directly with the simulation codes.
-
-Useful topics to understand include:
-
-1. Fundamentals of ISAC
-2. Radar signal processing
-3. MIMO communication systems
-4. MIMO radar
-5. Joint beamforming
-6. ISAC waveform design
-7. Optimization techniques
-8. RIS-assisted ISAC
-9. Near-field ISAC
-10. Learning-based ISAC
-
-A good starting point is to review recent **IEEE Communications Society, IEEE Signal Processing Society, IEEE Transactions on Wireless Communications, IEEE Transactions on Communications, IEEE Transactions on Signal Processing, IEEE Transactions on Vehicular Technology, and IEEE Journal on Selected Areas in Communications** publications related to ISAC.
-
 ---
 
-## Scope of This Collection
+## Other Helpful ISAC Repositories
 
-This repository focuses on code related to, but not limited to, the following ISAC research areas:
-
-### 1. MIMO-ISAC
-
-* MIMO-ISAC system design
-* Multi-antenna sensing
-* Joint transmit beamforming
-* Receive beamforming
-* Multi-user MIMO-ISAC
-* Communication-sensing trade-offs
-
-### 2. Joint Beamforming and Waveform Design
-
-* Joint communication and sensing beamforming
-* Radar waveform optimization
-* ISAC waveform design
-* Beampattern matching
-* Sensing SINR optimization
-* Communication QoS constraints
-* Pareto-optimal ISAC design
-
-### 3. RIS/IRS-Assisted ISAC
-
-* RIS-assisted ISAC
-* IRS-assisted ISAC
-* Active and passive beamforming
-* RIS phase optimization
-* RIS-enabled sensing
-* RIS-assisted localization
-* Near-field RIS-ISAC
-* STAR-RIS-assisted ISAC
-
-### 4. Near-Field and XL-MIMO ISAC
-
-* Near-field channel modeling
-* Extremely large-scale MIMO (XL-MIMO)
-* Spherical-wave propagation
-* Beam focusing
-* Near-field target localization
-* Near-field sensing and communication
-
-### 5. Localization and Positioning
-
-* Target localization
-* User positioning
-* Angle-of-arrival estimation
-* Angle-of-departure estimation
-* Range estimation
-* Joint range-angle estimation
-* Positioning-assisted ISAC
-
-### 6. Multi-Target and Multi-User ISAC
-
-* Multi-target detection
-* Multi-user communication
-* Target-user association
-* Interference management
-* Joint scheduling
-* Resource allocation
-
-### 7. Optimization-Based ISAC
-
-* Alternating optimization
-* Successive convex approximation (SCA)
-* Semidefinite relaxation (SDR)
-* Majorization-minimization (MM)
-* Fractional programming
-* Block coordinate descent (BCD)
-* Manifold optimization
-* WMMSE-based optimization
-
-### 8. Machine Learning for ISAC
-
-* Deep learning
-* Reinforcement learning
-* Deep reinforcement learning
-* Unsupervised learning
-* Neural beamforming
-* Learning-based waveform design
-* Learning-based localization
-* Graph neural networks
-* Federated learning for ISAC
-
-### 9. Sensing and Detection
-
-* Radar signal processing
-* Target detection
-* Parameter estimation
-* Doppler estimation
-* Range estimation
-* Angle estimation
-* Clutter suppression
-* Detection probability analysis
-
-### 10. Emerging ISAC Technologies
-
-* Cell-free ISAC
-* UAV-assisted ISAC
-* THz ISAC
-* mmWave ISAC
-* V2X-ISAC
-* Integrated sensing, communication, and computation
-* Integrated sensing and positioning
-* Semantic ISAC
-* ISAC with intelligent surfaces
-* ISAC with reconfigurable antennas
-* ISAC for autonomous systems
-
----
-
-## Code Categories
-To make the collection easier to navigate, projects can be classified using the following tags:
-`MIMO-ISAC`
-`RIS-ISAC`
-`IRS-ISAC`
-`Near-Field-ISAC`
-`XL-MIMO`
-`Beamforming`
-`Waveform-Design`
-`Localization`
-`Target-Detection`
-`Multi-User-ISAC`
-`Multi-Target-ISAC`
-`Optimization`
-`Machine-Learning`
-`Deep-Learning`
-`Reinforcement-Learning`
-`Cell-Free-ISAC`
-`UAV-ISAC`
-`THz-ISAC`
-`mmWave-ISAC`
-`V2X-ISAC`
-`Semantic-ISAC`
+* **[Must-Reading-on-ISAC](https://github.com/yuanhao-cui/Must-Reading-on-ISAC)** (Fan Liu, Yuanhao Cui, and Nate Raymondi) — Landmark ISAC papers with MATLAB code (requires [CVX](http://cvxr.com/cvx/) and [Manopt](https://www.manopt.org/)).
+* **[Awesome-Integrated-Sensing-and-Communications](https://github.com/yuanhao-cui/Awesome-Integrated-Sensing-and-Communications)** (Di Zhang, Yuanhao Cui, et al.) — Broad reading list and benchmarks for ISAC.
 
 ---
 
 ## Contributing
 
-If you find a new **ISAC paper with publicly available code**, please consider contributing it to this collection.
-
-You can:
-
-* Open an issue
-* Submit a pull request
-* Suggest a paper/code repository
-* Report an incorrect or broken link
-* Report duplicate entries
-* Suggest a new research category
-
-When submitting a new entry, please provide:
-
-1. Paper title
-2. Authors
-3. Publication year
-4. Publication venue
-5. Paper link
-6. Code repository
-7. Research category
-8. Programming language, if known
-9. Dataset information, if applicable
-
-Please make sure that the code is publicly accessible and that the corresponding paper can be identified.
+Know an ISAC paper with public code, or spotted a broken link or duplicate? Please open an issue or send a pull request with the paper title, authors, year/venue, paper link, and repository URL.
 
 ---
 
-## ⚖️ Copyright, Intellectual Property & Legal Disclaimer
+## Disclaimer
 
-### 1. Intellectual Property & Copyright Ownership
-* **All third-party code repositories, simulation packages, datasets, software implementations, and research papers listed in this collection are the exclusive intellectual property and copyright of their respective authors, institutions, and publishers (e.g., IEEE, Elsevier, Springer, ACM, etc.).**
-* This repository **does NOT claim ownership, copyright, or licensing rights** over any linked third-party source code, simulations, or published articles.
-* This repository functions strictly as an **educational index, academic curation directory, and research guide** pointing researchers to publicly accessible author-hosted repositories and publisher DOIs.
+All linked codebases and papers belong to their respective authors and publishers—this repository is strictly an academic index for research and reproducibility, and we make no claim of ownership or warranty over external code. Please respect each repository's license and cite the original paper when using it.
 
-### 2. Fair Use & Academic Non-Commercial Purpose
-* This repository is curated and maintained purely for **non-commercial, educational, and academic research purposes** under the principles of **Fair Use** (17 U.S. Code § 107 and international fair dealing equivalents).
-* The inclusion of bibliographic metadata (paper titles, author names, publication venues, DOIs, and hyperlinks) follows standard international academic referencing practices to enhance the discoverability, reproducibility, and citation of the original authors' work.
-
-### 3. Compliance with Third-Party Licenses & Mandatory Citation
-* Anyone accessing, downloading, or using the linked repositories must comply fully with the **individual license terms** specified in each original repository (e.g., MIT, Apache 2.0, GPL, BSD, Creative Commons, or custom research licenses).
-* If you use any implementation from this collection in research that results in a publication, you **must cite the original research publication** as specified by the respective authors.
-
-### 4. Notice & Takedown Policy (Content Removal Request)
-* We deeply respect the intellectual property rights of all authors, researchers, and academic publishers.
-* If you are an author, copyright owner, or institutional representative and wish to have your paper reference, code link, or metadata **modified, updated, or removed** from this directory, please open an issue or contact the repository maintainer directly at:
-  📧 **harshraone@gmail.com**
-* Any requested removal or modification will be **promptly and unconditionally honored**.
-
-### 5. Limitation of Liability & No Warranty
-* All external links, code references, and bibliographic entries are provided on an **"AS IS" BASIS WITHOUT WARRANTIES OF ANY KIND**, express or implied, including but not limited to warranties of accuracy, merchantability, fitness for a particular purpose, non-infringement, or reproducibility.
-* The repository maintainer is not liable for any issues, damages, bugs, or data loss arising from the use of third-party implementations. Users execute and evaluate third-party code entirely at their own risk.
-
----
-
-## Acknowledgement
-
-This collection is inspired by the idea of maintaining centralized code collections for wireless communications and RIS/IRS research.
-
-The objective is to promote:
-
-**Open Research → Reproducible Research → Extensible Research → Better ISAC Research**
-
-If this collection is useful for your research, please consider giving the repository a **STAR** ⭐.
-
-If you maintain an ISAC code repository and would like it included, please open an issue or submit a pull request.
+If you are an author or copyright holder and would like an entry updated or removed, please open an issue or email **harshraone@gmail.com** and it will be handled right away.
 
 ---
 
 ## Maintainer
 
-**[Harsh Raj]**
+**Harsh Raj** — [Website](https://harshra1-ultra.github.io/harsh/index.html)
 
-ISAC Codes Collection
-[[GitHub Profile / Website](https://harshra1-ultra.github.io/harsh/index.html)]
+If you find this collection helpful, feel free to leave a ⭐ and share it with fellow researchers.
 
----
-
-## Related Resources
-
-* ISAC research papers and surveys
-* IEEE ISAC publications
-* Open-source ISAC simulation frameworks
-* RIS/IRS-assisted ISAC codes
-* MIMO radar implementations
-* Wireless channel simulation tools
-* Machine-learning-based ISAC implementations
-
----
-
-### ⭐ If this collection helps your research, please STAR the repository and share it with other ISAC researchers.
-
-**Let's build a comprehensive open-source ecosystem for ISAC research.**
 ![GitHub stars](https://img.shields.io/github/stars/Harshra1-ultra/ISAC-Code-collections?style=social)
-
 ![GitHub forks](https://img.shields.io/github/forks/Harshra1-ultra/ISAC-Code-collections)
-
 ![License](https://img.shields.io/github/license/Harshra1-ultra/ISAC-Code-collections)
-
 ![Last commit](https://img.shields.io/github/last-commit/Harshra1-ultra/ISAC-Code-collections)
-## Repository Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Harshra1-ultra/ISAC-Code-collections&type=Date)](https://star-history.com/#Harshra1-ultra/ISAC-Code-collections&Date)
-
-<!-- <p align="center">
-  <img src="panda.gif" alt="Panda Star" width="400" />
-</p> -->
