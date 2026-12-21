@@ -1,6 +1,6 @@
 # ISAC-Codes-Collection
 
-A curated collection of publicly available **MATLAB and Python codes, simulation packages, and datasets** for **Integrated Sensing and Communication (ISAC)** research — covering beamforming, waveform design, MIMO/RIS-assisted ISAC, near-field sensing, parameter estimation, optimization, and learning-based methods.
+ **MATLAB and Python codes, simulation packages, and datasets** for **Integrated Sensing and Communication (ISAC)** 
 
 **First Update:** 5/06/2026 &nbsp;|&nbsp; **Latest Update:** 21/12/2026 &nbsp;|&nbsp; **Papers/Projects:** 67
 
